@@ -2,5 +2,13 @@
   "debt-snowball-planner": {
     "name": "South African Debt Snowball Planner",
     "price": 99.0
+  },
+  "payslip-overtime-decoder": {
+    "name": "Payslip and Overtime Decoder (English + Afrikaans)",
+    "price": 79.0
+  },
+  "car-finance-real-cost-calculator": {
+    "name": "Car-finance Real-cost Calculator (English + Afrikaans)",
+    "price": 49.0
   }
 }

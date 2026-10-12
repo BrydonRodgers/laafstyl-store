@@ -1,5 +1,11 @@
 {
+  "car-finance-real-cost-calculator": {
+    "default": "https://www.payfast.co.za/eng/process?merchant_id=33811799&merchant_key=igwldnq55rvor&return_url=https%3A%2F%2Fshop.laafstyl.org%2Fthanks.html%3Fp%3Dcar-finance-real-cost-calculator&cancel_url=https%3A%2F%2Fshop.laafstyl.org%2Fp%2Fcar-finance-real-cost-calculator.html&notify_url=https%3A%2F%2Fpay.laafstyl.org%2Fwebhook%2Fpayfast-itn&m_payment_id=store-car-finance-real-cost-calculator-default&amount=49.00&item_name=Car-finance+Real-cost+Calculator+%28English+%2B+Afrikaans%29&item_description=Excel+calculator+with+live+formulas%3A+compare+3+car-finance+quotes%2C+see+the+true+total+cost%2C+effective+rate+with+fees%2C+balloon%2C+negative+equity+and+whether+you+can+afford+the+whole+car.&custom_str1=default&signature=5879ce9390cabb7159f498bd9eacfbec"
+  },
   "debt-snowball-planner": {
     "default": "https://www.payfast.co.za/eng/process?merchant_id=33811799&merchant_key=igwldnq55rvor&return_url=https%3A%2F%2Fshop.laafstyl.org%2Fthanks.html%3Fp%3Ddebt-snowball-planner&cancel_url=https%3A%2F%2Fshop.laafstyl.org%2Fp%2Fdebt-snowball-planner.html&notify_url=https%3A%2F%2Fpay.laafstyl.org%2Fwebhook%2Fpayfast-itn&m_payment_id=store-debt-snowball-planner-default&amount=99.00&item_name=South+African+Debt+Snowball+Planner&item_description=Excel+debt+planner+with+live+formulas%3A+snowball+vs+avalanche%2C+settlement+check+and+phone+script.&custom_str1=default&signature=029f2e5501f06fbe869e09f94be0013b"
+  },
+  "payslip-overtime-decoder": {
+    "default": "https://www.payfast.co.za/eng/process?merchant_id=33811799&merchant_key=igwldnq55rvor&return_url=https%3A%2F%2Fshop.laafstyl.org%2Fthanks.html%3Fp%3Dpayslip-overtime-decoder&cancel_url=https%3A%2F%2Fshop.laafstyl.org%2Fp%2Fpayslip-overtime-decoder.html&notify_url=https%3A%2F%2Fpay.laafstyl.org%2Fwebhook%2Fpayfast-itn&m_payment_id=store-payslip-overtime-decoder-default&amount=79.00&item_name=Payslip+and+Overtime+Decoder+%28English+%2B+Afrikaans%29&item_description=Excel+payslip+checker+with+live+formulas%3A+works+out+what+your+payslip+should+show+for+overtime%2C+UIF+and+PAYE%2C+and+flags+lines+to+query.&custom_str1=default&signature=ec1f42f608a2e7e4d798532735b90864"
   }
 }
